@@ -1,0 +1,4 @@
+.venv/
+data/
+slicer/dl/
+__pycache__/
